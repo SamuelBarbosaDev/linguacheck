@@ -115,7 +115,9 @@ npm run generate     # site estático em .output/public
 O workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) testa, gera e publica o site a cada push na `main`.
 
 1. Em **Settings → Pages**, escolha **Source: GitHub Actions**.
-2. Faça push na `main`. O site fica em `https://<usuário>.github.io/<repositório>/`. O caminho base vem do nome do repositório (`NUXT_APP_BASE_URL`).
+2. Faça push na `main`. O caminho base vem do nome do repositório (`NUXT_APP_BASE_URL`). A URL pública usada no link canônico e no sitemap vem de `NUXT_PUBLIC_SITE_URL` (variável de repositório `SITE_URL`; padrão: https://samuelevangelista.com.br/linguacheck). Se mudar o domínio, atualize também `public/robots.txt` e `public/sitemap.xml`.
+
+Publicado em: **https://samuelevangelista.com.br/linguacheck/**
 
 ## Adicionar um idioma
 

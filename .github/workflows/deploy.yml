@@ -40,7 +40,9 @@ jobs:
         env:
           # Repositório de projeto: o site fica em https://<usuário>.github.io/<repositório>/
           NUXT_APP_BASE_URL: /${{ github.event.repository.name }}/
-          NUXT_PUBLIC_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          # URL pública final (o GitHub Pages desta conta usa domínio próprio).
+          # Para outro domínio, defina a variável de repositório SITE_URL.
+          NUXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL || 'https://samuelevangelista.com.br/linguacheck' }}
 
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'

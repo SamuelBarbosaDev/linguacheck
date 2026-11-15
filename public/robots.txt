@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://samuelbarbosadev.github.io/linguacheck/sitemap.xml
+Sitemap: https://samuelevangelista.com.br/linguacheck/sitemap.xml

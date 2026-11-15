@@ -26,7 +26,7 @@ function fixHunspellInterop(): Plugin {
 }
 
 const baseURL = process.env.NUXT_APP_BASE_URL || '/'
-const siteUrl = (process.env.NUXT_PUBLIC_SITE_URL || 'https://samuelbarbosadev.github.io/linguacheck').replace(/\/$/, '')
+const siteUrl = (process.env.NUXT_PUBLIC_SITE_URL || 'https://samuelevangelista.com.br/linguacheck').replace(/\/$/, '')
 
 export default defineNuxtConfig({
   compatibilityDate: '2026-11-01',
