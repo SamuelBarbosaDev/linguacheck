@@ -1,0 +1,26 @@
+# Nuxt
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# Dependências
+node_modules
+
+# Dicionários copiados no postinstall (scripts/copy-dictionaries.mjs)
+public/dictionaries
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+.env
+.env.*
+!.env.example
+coverage
